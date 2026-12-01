@@ -229,3 +229,4 @@ runs/
 *.onnx
 *.engine
 wandb/
+configs/visdrone_val_cocoidx.yaml
