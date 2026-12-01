@@ -59,9 +59,15 @@ python scripts/train_yolo.py --epochs 20 --batch 16
 
 ## Sonuçlar
 
+| Deney | mAP50 | mAP50-95 | P | R | Ortam |
+|---|---|---|---|---|---|
+| Sıfır-atış (6 COCO sınıfı) | 0.135 | 0.076 | 0.314 | 0.161 | RTX 3050 Laptop |
+| İnce ayar (10 VisDrone sınıfı) | 0.279 | 0.156 | 0.415 | 0.303 | Colab T4 |
+
 Deney sonuçları `results/` dizininde JSON formatında saklanır:
-- `results/zeroshot/` — sıfır-atış değerlendirme (yerel RTX 3050)
-- `results/finetune/` — ince ayar eğitimi (EVREN/Colab)
+- `results/zeroshot/` — sıfır-atış değerlendirme (yerel RTX 3050, COCO→VisDrone eşleştirmeli)
+- `results/finetune/` — ince ayar eğitimi (Colab T4, 20 epoch)
+- `results/visdrone_stats_train.json` — train kümesi istatistikleri
 
 ## Depo Yapısı
 

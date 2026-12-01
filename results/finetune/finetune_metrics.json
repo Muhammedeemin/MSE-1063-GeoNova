@@ -1,0 +1,27 @@
+{
+  "experiment": "finetune",
+  "model": "yolov8n.pt",
+  "dataset": "VisDrone2019-DET",
+  "epochs": 20,
+  "batch": 16,
+  "imgsz": 640,
+  "device": "Tesla T4",
+  "train_time_s": 2691.7,
+  "mAP50": 0.2793,
+  "mAP50-95": 0.1561,
+  "precision": 0.4151,
+  "recall": 0.3031,
+  "peak_vram_mb": 3860.0,
+  "ap50_per_class": {
+    "pedestrian": 0.289,
+    "people": 0.2174,
+    "bicycle": 0.0535,
+    "car": 0.704,
+    "van": 0.3219,
+    "truck": 0.2559,
+    "tricycle": 0.1928,
+    "awning-tricycle": 0.0815,
+    "bus": 0.3812,
+    "motor": 0.2958
+  }
+}
