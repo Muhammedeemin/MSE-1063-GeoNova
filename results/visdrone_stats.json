@@ -1,0 +1,20 @@
+[
+  {
+    "split": "VisDrone2019-DET-val",
+    "images": 548,
+    "total_boxes": 38759,
+    "avg_objects_per_image": 70.7,
+    "class_distribution": {
+      "pedestrian": 8844,
+      "people": 5125,
+      "bicycle": 1287,
+      "car": 14064,
+      "van": 1975,
+      "truck": 750,
+      "tricycle": 1045,
+      "awning-tricycle": 532,
+      "bus": 251,
+      "motor": 4886
+    }
+  }
+]

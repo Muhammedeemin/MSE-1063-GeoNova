@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ── Proje özel ──────────────────────────────────────────────
+datasets/
+runs/
+*.pt
+*.onnx
+*.engine
+wandb/

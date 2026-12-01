@@ -1,0 +1,35 @@
+{
+  "experiment": "zero-shot",
+  "model": "yolov8n.pt",
+  "dataset": "VisDrone2019-DET-val",
+  "imgsz": 640,
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "mAP50": 0.0168,
+  "mAP50-95": 0.0078,
+  "precision": 0.064,
+  "recall": 0.0487,
+  "eval_time_s": 45.3,
+  "note": "COCO pretrained weights evaluated on VisDrone 10-class labels WITHOUT class index remapping. Only person(COCO idx 0) and pedestrian(VisDrone idx 0) share the same index; all vehicle class indices differ between COCO and VisDrone, so their AP50 reflects index mismatch rather than detection quality.",
+  "ap50_per_class": {
+    "person(COCO)→pedestrian(VisDrone)": 0.1181,
+    "bicycle(COCO)→people(VisDrone)": 0.0036,
+    "car(COCO)→bicycle(VisDrone)": 0.0004,
+    "motorcycle(COCO)→car(VisDrone)": 0.0019,
+    "airplane(COCO)→van(VisDrone)": 0.0009,
+    "bus(COCO)→truck(VisDrone)": 0.026,
+    "train(COCO)→tricycle(VisDrone)": 0.0001,
+    "truck(COCO)→awning-tricycle(VisDrone)": 0.0063,
+    "boat(COCO)→bus(VisDrone)": 0.0021,
+    "traffic light(COCO)→motor(VisDrone)": 0.009
+  },
+  "mAP50_all_10_index_based": 0.0168,
+  "AP50_person_pedestrian_only_true_match": 0.1181,
+  "semantic_class_mapping": {
+    "person(0)→pedestrian(0)": "index match",
+    "bicycle(1)→bicycle(2)": "index mismatch",
+    "car(2)→car(3)": "index mismatch",
+    "motorcycle(3)→motor(9)": "index mismatch",
+    "bus(5)→bus(8)": "index mismatch",
+    "truck(7)→truck(5)": "index mismatch"
+  }
+}

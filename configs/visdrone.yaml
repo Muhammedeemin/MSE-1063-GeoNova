@@ -1,0 +1,20 @@
+# VisDrone2019-DET dataset config for YOLOv8
+# Kaynak: Zhu vd., "Detection and Tracking Meet Drones Challenge",
+#         IEEE TPAMI, 44(11), 7380-7399, 2022.
+
+path: C:/Users/M.EMİN AKBULUT/Desktop/bitirme tezi/MSE-1063-GeoNova/datasets/VisDrone
+train: VisDrone2019-DET-train/images
+val: VisDrone2019-DET-val/images
+
+# VisDrone sınıfları (ignored-regions=0 ve others=11 atlanır)
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
